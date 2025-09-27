@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration name="Build with Spotless" type="MavenRunConfiguration" factoryName="Maven">
+    <option name="workingDirPath" value="$MODULE_DIR$" />
+    <option name="goals" value="spotless:apply clean install" />
+    <option name="runnerId" value="MavenWrapper" />
+    <option name="envs">
+      <map>
+        <entry key="SPRING_PROFILES_ACTIVE" value="dev" />
+        <entry key="MY_API_KEY" value="placeholder-api-key" />
+      </map>
+    </option>
+    <method v="2" />
+  </configuration>
+</component>
